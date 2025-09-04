@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+main {
+    padding: 20px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+#first {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    gap: 30px;
+}
+#first-left .text-box {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border: 1px solid gray;
+    width: 325px;
+    border-radius: 15px;
+    line-height: 1.6;
+}
+.commet {
+    background-color: black;
+    border: 1px solid black;
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    transform: rotate(45deg);
+    top: 178px;
+    left: 45px;
+
+}
+
+#first-left #profile {
+    display: flex;
+    align-items: center;
+    margin-top: 0.5rem;
+    margin-left: 0.75rem
+}
+#first-left #profile p {
+    margin-top: -.75rem;
+}
+#profile img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+
+#first-right .text-box {
+    width: 285px;
+    line-height: 1.67;
+    border-radius: 15px;
+    border: 2px solid gray;
+    padding: 1rem;
+}
+
+#first-right #profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0.5rem
+
+
+}#first-right #profile p {
+    margin-top: -1.35rem;
+}
+
+#second {
+    display: flex;
+    padding: 1rem;
+}
+
+#second img {
+    width: 280px;
+    height: 250px;
+    border-radius: 15px;
+    margin-right: 20px;
+}
+#second-right {
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    padding: 0.5rem 1.5rem;
+    line-height: 1.35;
+}
+
+#second-right h2 {
+    margin-top: -.5rem;
+    font-weight: 400;
+}
+
+#second-right h4 {
+    margin-top: -1rem;
+    color: gray;
+}
+
+
+.stars {
+    letter-spacing: -5px;
+    font-size: 1.25rem;
+}
+#third {
+  padding: 1rem;
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 15px;
+  margin: 1rem;
+}
+
+#carrusel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 1rem;
+}
+
+#carrusel img {
+  border-radius: 50%;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Lateral */
+#carrusel .img-gray {
+  width: 55px;
+  height: 55px;
+  opacity: 0.5;
+}
+
+#carrusel .active {
+  width: 85px;
+  height: 85px;
+  border: 1px solid black;
+  opacity: 1;
+}
+
+/* Flechas */
+#carrusel .arrow {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+#third h3 {
+    font-size: 1rem;
+}
